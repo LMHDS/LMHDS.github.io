@@ -11,7 +11,7 @@
   <meta property="og:description" content="Efficient video generation and hardware acceleration. Publications, news, and open-source research projects.">
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://lmhds.github.io/">
-  <meta property="og:image" content="https://lmhds.github.io/assets/restar.png">
+  <meta property="og:image" content="https://lmhds.github.io/assets/resar.png">
   <link rel="icon" href="assets/monogram.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
   <script src="site.js" defer></script>
@@ -62,33 +62,33 @@
         <p>I study efficient AI systems in the
           <a href="https://engineering.jhu.edu/ece/">Department of Electrical and Computer Engineering</a> at
           <strong>Johns Hopkins University</strong>.</p>
-        <p>My current research focuses on <strong>efficient video generation</strong>. As a model generates a longer video, which parts of the past should it revisit in detail? In <a href="#restar">ReSTAR</a>, we use the same estimate of attention error to decide which tokens to process and how to compress the model’s key–value cache.</p>
+        <p>My current research focuses on <strong>efficient video generation</strong>. As a model generates a longer video, which parts of the past should it revisit in detail? In <a href="#resar">ResAR</a>, we use the same estimate of attention error to decide which tokens to process and how to compress the model’s key–value cache.</p>
         <p>I also work on <strong>hardware acceleration</strong> for neural networks. In <a href="#beyond-macs">Beyond MACs</a>, we explored how the order of tensor operations and the design of an FPGA accelerator jointly determine latency.</p>
       </section>
 
       <section id="news" aria-labelledby="news-heading">
         <h2 id="news-heading"><span aria-hidden="true">🔥</span> News</h2>
         <ul class="updates">
-          <li><time datetime="2026-12-29">2026.12</time><span>We released the <a href="https://github.com/LMHDS/ReSTAR">ReSTAR code</a> for InfinityStar, with an optional Wan2.2 adapter.</span></li>
-          <li><time datetime="2026-12-16">2026.12</time><span>🎉 <a href="#restar">ReSTAR</a> was accepted at <strong>ICLR 2027</strong>!</span></li>
+          <li><time datetime="2026-12-29">2026.12</time><span>We released the <a href="https://github.com/LMHDS/ResAR">ResAR code</a> for InfinityStar, with an optional Wan2.2 adapter.</span></li>
+          <li><time datetime="2026-12-16">2026.12</time><span>🎉 <a href="#resar">ResAR</a> was accepted at <strong>ICLR 2027</strong>!</span></li>
           <li><time datetime="2026-11-02">2026.11</time><span>Our updated preprint <a href="https://arxiv.org/abs/2511.17971">Beyond MACs</a> is available on arXiv.</span></li>
         </ul>
       </section>
 
       <section id="publications" aria-labelledby="pub-heading">
         <h2 id="pub-heading"><span aria-hidden="true">📝</span> Publications</h2>
-        <article class="paper" id="restar">
-          <a class="figure" href="assets/restar.png" aria-label="Enlarge the ReSTAR method figure">
+        <article class="paper" id="resar">
+          <a class="figure" href="assets/resar.png" aria-label="Enlarge the ResAR method figure">
             <span class="venue">ICLR 2027</span>
-            <img src="assets/restar.png" width="2600" height="880" alt="ReSTAR uses output residuals to guide sparse attention and history compression.">
+            <img src="assets/resar.png" width="2600" height="880" alt="ResAR uses output residuals to guide sparse attention and history compression.">
           </a>
           <div>
-            <h3><a href="https://github.com/LMHDS/ReSTAR">ReSTAR: Efficient Residual-Centric Inference for Spacetime Autoregressive Video Generation</a></h3>
+            <h3><a href="https://github.com/LMHDS/ResAR">ResAR: Efficient Residual-Centric Inference for Spacetime Autoregressive Video Generation</a></h3>
             <p class="authors"><strong>Minghe Li</strong>, Yang Sui, Xiao Jin, Yu Cheng, Bo Yuan</p>
             <div class="resources">
-              <a href="https://github.com/LMHDS/ReSTAR">Code</a>
-              <a href="https://github.com/LMHDS/ReSTAR/blob/main/docs/reproducibility.md">Reproduction guide</a>
-              <a href="assets/restar.bib" class="bib">BibTeX</a>
+              <a href="https://github.com/LMHDS/ResAR">Code</a>
+              <a href="https://github.com/LMHDS/ResAR/blob/main/docs/reproducibility.md">Reproduction guide</a>
+              <a href="assets/resar.bib" class="bib">BibTeX</a>
             </div>
             <p>On InfinityStar, sparse attention speeds up 720p video generation by up to <strong>1.86×</strong>. At 480p, combining sparse attention and quantization reduces the retained KV cache size by a factor of <strong>5.74</strong>.</p>
           </div>
