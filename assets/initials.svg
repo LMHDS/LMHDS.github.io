@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <title>Minghe Li</title>
+  <defs>
+    <linearGradient id="paper" x2=".92" y2="1">
+      <stop stop-color="#edf6ff"/>
+      <stop offset="1" stop-color="#c6dced"/>
+    </linearGradient>
+    <clipPath id="round"><circle cx="120" cy="120" r="120"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="240" height="240" fill="url(#paper)"/>
+    <g fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="1.5">
+      <path d="M-5 177Q47 126 122 184T255 168M-5 185Q47 134 122 192T255 176M-5 193Q47 142 122 200T255 184M-5 201Q47 150 122 208T255 192M-5 209Q47 158 122 216T255 200"/>
+    </g>
+    <path fill="#153f68" d="M42 72H69L102 141L132 72H157V76Q146 76 146 84V150Q146 157 157 157V161H120V157Q132 157 132 150V86L98 162H95L59 88V145Q59 157 73 157V161H42V157Q53 157 53 145V87Q53 77 42 76Z"/>
+    <path fill="#216388" d="M145 72H179V76Q168 76 168 84V150Q168 156 178 156H193Q205 156 210 138H214L208 161H145V157Q154 157 154 150V84Q154 76 145 76Z"/>
+  </g>
+</svg>

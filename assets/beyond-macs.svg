@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" role="img" aria-labelledby="name desc">
+  <title id="name">Contraction paths for one ViT-Ti/4 layer</title>
+  <desc id="desc">The minimum-MAC path takes 4.22 million MACs and 13,600 simulated cycles. The latency-selected path takes 4.23 million MACs and 10,400 simulated cycles, reducing latency by 23.5 percent. Data from Figure 1 of Beyond MACs.</desc>
+  <rect width="680" height="300" fill="white"/>
+  <g font-family="Helvetica, Arial, sans-serif" fill="#273d56">
+    <g font-size="22">
+      <rect x="54" y="17" width="24" height="19" rx="3" fill="#97aec6"/>
+      <text x="90" y="34">Minimum MACs</text>
+      <rect x="334" y="17" width="24" height="19" rx="3" fill="#167b83"/>
+      <text x="369" y="34">Latency-selected</text>
+    </g>
+    <path d="M36 212H314M366 212H644" stroke="#8e9db0" stroke-width="2"/>
+    <path d="M340 63v193" stroke="#dce2ea" stroke-width="2" stroke-dasharray="4 7"/>
+    <path d="M79 211V88.29h83V211ZM410 211V76h83V211Z" fill="#97aec6"/>
+    <path d="M189 211V88h83V211ZM520 211V107.76h83V211Z" fill="#167b83"/>
+    <g font-size="23" font-weight="600" text-anchor="middle">
+      <text x="120.5" y="79">4.22</text>
+      <text x="230.5" y="79">4.23</text>
+      <text x="451.5" y="67">13,600</text>
+      <text x="561.5" y="99">10,400</text>
+      <text x="175" y="243">MACs (millions)</text>
+      <text x="505" y="243">Simulated cycles</text>
+    </g>
+    <text x="340" y="284" text-anchor="middle" font-size="21" fill="#54697c">ViT-Ti/4 · One tensor-train layer</text>
+  </g>
+</svg>
