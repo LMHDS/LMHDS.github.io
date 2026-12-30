@@ -4,8 +4,8 @@
 
 ## Updating the site
 
-- Edit `index.html` to change the biography, links, news, publications or projects. Each section has a matching navigation anchor.
-- Replace the initials with a portrait by adding a web-ready image to `assets/` and updating the `portrait` image in `index.html`.
+- Edit `index.html` to update the biography, news, publications, education, research, projects or internships. Each section has a matching navigation anchor.
+- The portrait uses `assets/minghe-li.jpg`. Adjust the frame with `.portrait img` in `style.css`.
 - Each publication links to its own figure and BibTeX file in `assets/`. The links work directly, and `site.js` adds a larger preview and citation copying.
 - Update `style.css` for typography, spacing and mobile layout.
 

@@ -4,14 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Minghe Li | Johns Hopkins University</title>
-  <meta name="description" content="Minghe Li’s research on efficient video generation, sparse attention, KV cache compression, and hardware acceleration at Johns Hopkins University.">
+  <meta name="description" content="Minghe Li, M.S. student in Electrical and Computer Engineering at Johns Hopkins University. Research on efficient video generation and hardware acceleration.">
   <meta name="author" content="Minghe Li">
   <link rel="canonical" href="https://lmhds.github.io/">
   <meta property="og:title" content="Minghe Li | Academic Homepage">
   <meta property="og:description" content="Efficient video generation and hardware acceleration. Publications, news, and open-source research projects.">
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://lmhds.github.io/">
-  <meta property="og:image" content="https://lmhds.github.io/assets/resar.png">
+  <meta property="og:image" content="https://lmhds.github.io/assets/minghe-li.jpg">
+  <meta property="og:image:alt" content="Minghe Li">
   <link rel="icon" href="assets/monogram.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
   <script src="site.js" defer></script>
@@ -28,16 +29,22 @@
         <a href="#about-me" aria-current="location">About Me</a>
         <a href="#news">News</a>
         <a href="#publications">Publications</a>
+        <a href="#education">Education</a>
+        <a href="#research">Research</a>
         <a href="#projects">Projects</a>
+        <a href="#internships">Internships</a>
       </div>
     </nav>
   </header>
 
   <main class="wrap layout" id="main">
     <aside class="profile" aria-label="Author">
-      <img class="portrait" src="assets/initials.svg" width="180" height="180" alt="Minghe Li">
+      <div class="portrait">
+        <img src="assets/minghe-li.jpg" width="1707" height="1280" alt="Minghe Li">
+      </div>
       <div class="identity">
         <h1>Minghe Li</h1>
+        <p class="role">M.S. Student</p>
         <p>Electrical and Computer Engineering</p>
         <a class="school" href="https://www.jhu.edu/">Johns Hopkins University</a>
       </div>
@@ -59,11 +66,8 @@
 
     <article class="content">
       <section id="about-me" aria-label="About me">
-        <p>I study efficient AI systems in the
-          <a href="https://engineering.jhu.edu/ece/">Department of Electrical and Computer Engineering</a> at
-          <strong>Johns Hopkins University</strong>.</p>
-        <p>My current research focuses on <strong>efficient video generation</strong>. As a model generates a longer video, which parts of the past should it revisit in detail? In <a href="#resar">ResAR</a>, we use the same estimate of attention error to decide which tokens to process and how to compress the model’s key–value cache.</p>
-        <p>I also work on <strong>hardware acceleration</strong> for neural networks. In <a href="#beyond-macs">Beyond MACs</a>, we explored how the order of tensor operations and the design of an FPGA accelerator jointly determine latency.</p>
+        <p>I’m an M.S. student in <a href="https://engineering.jhu.edu/ece/">Electrical and Computer Engineering</a> at <strong>Johns Hopkins University</strong>. I expect to graduate in May 2027. I earned my B.E. in Microelectronics Engineering from <strong>Huazhong University of Science and Technology</strong> and spent my final undergraduate year as an exchange student at <strong>UC Santa Barbara</strong>.</p>
+        <p>My research focuses on <strong>efficient video generation</strong> and <strong>hardware acceleration</strong>. In <a href="#resar">ResAR</a>, we studied how much of a video’s history a model needs to revisit when generating the next clip. In <a href="#beyond-macs">Beyond MACs</a>, we explored why a neural network can run faster on an FPGA even when it performs more arithmetic.</p>
       </section>
 
       <section id="news" aria-labelledby="news-heading">
@@ -113,22 +117,80 @@
         </article>
       </section>
 
+      <section id="education" aria-labelledby="education-heading">
+        <h2 id="education-heading"><span aria-hidden="true">🎓</span> Education</h2>
+        <ul class="experience">
+          <li>
+            <h3><a href="https://www.jhu.edu/">Johns Hopkins University</a></h3>
+            <span class="period"><time datetime="2026-01">Jan 2026</time> – <time datetime="2027-05">May 2027</time> (expected)</span>
+            <p>M.S. in Electrical and Computer Engineering</p>
+          </li>
+          <li>
+            <h3><a href="https://www.ucsb.edu/">University of California, Santa Barbara</a></h3>
+            <span class="period"><time datetime="2024-09">Sep 2024</time> – <time datetime="2025-06">Jun 2025</time></span>
+            <p>Exchange student in Electrical and Computer Engineering</p>
+          </li>
+          <li>
+            <h3><a href="https://english.hust.edu.cn/">Huazhong University of Science and Technology</a></h3>
+            <span class="period"><time datetime="2021-09">Sep 2021</time> – <time datetime="2025-06">Jun 2025</time></span>
+            <p>B.E. in Microelectronics Engineering</p>
+          </li>
+        </ul>
+      </section>
+
+      <section id="research" aria-labelledby="research-heading">
+        <h2 id="research-heading"><span aria-hidden="true">🔬</span> Research Experience</h2>
+        <ul class="experience">
+          <li>
+            <h3>Rutgers University</h3>
+            <span class="period"><time datetime="2025-07">Jul 2025</time> – <time datetime="2026-09">Sep 2026</time></span>
+            <p class="topic">Efficient autoregressive video generation · Advised by <a href="https://ece.rutgers.edu/bo-yuan">Prof. Bo Yuan</a></p>
+            <p>I developed two methods for <a href="#resar">ResAR</a> that use the residual error after approximating attention with block averages. Output-Sensitive Routing selects which blocks need full attention. Residual-Interaction Quantization preserves key–value interactions in a 2-bit cache.</p>
+          </li>
+          <li>
+            <h3>UC Santa Barbara</h3>
+            <span class="period"><time datetime="2024-10">Oct 2024</time> – <time datetime="2025-11">Nov 2025</time></span>
+            <p class="topic">FPGA acceleration for tensorized neural networks · Advised by <a href="https://www.ece.ucsb.edu/people/faculty/zheng-zhang">Prof. Zheng Zhang</a></p>
+            <p>For <a href="#beyond-macs">Beyond MACs</a>, I developed a method that uses estimated latency to select tensor contraction paths and dataflows. I implemented 8-bit models and deployed the selected designs on a VU9P FPGA running at 200 MHz.</p>
+          </li>
+        </ul>
+      </section>
+
       <section id="projects" aria-labelledby="projects-heading">
         <h2 id="projects-heading"><span aria-hidden="true">💻</span> Projects</h2>
-        <ul class="projects">
+        <ul class="experience projects">
           <li>
             <h3><a href="https://github.com/LMHDS/Stage-Aware-View-Selection-for-CasMVSNet">Stage-Aware View Selection for CasMVSNet</a></h3>
-            <p>How many source views does a 3D reconstruction model need? This study varies view selection and cost-volume weighting at inference time while keeping the pretrained model fixed.</p>
+            <span class="period"><time datetime="2026-01">Jan 2026</time> – <time datetime="2026-05">May 2026</time></span>
+            <p class="topic">Johns Hopkins University · Course project with Prof. Ziyun Wang</p>
+            <p>I studied how many views a 3D reconstruction model needs at each stage. On the DTU benchmark, selecting three source views per stage and weighting them per pixel reduced mean reconstruction error from 0.4505 to 0.4333 mm without retraining.</p>
           </li>
           <li>
             <h3><a href="https://github.com/LMHDS/Robust-Multimodal-Video-Identity-Verification-with-Audio-Visual-Consistency-Gating">AVID-Fusion</a></h3>
-            <p>A speaker verification system that weighs face and voice evidence by signal quality and checks whether lip movements match the audio.</p>
+            <span class="period"><time datetime="2026-01">Jan 2026</time> – <time datetime="2026-05">May 2026</time></span>
+            <p class="topic">Johns Hopkins University · Advised by Prof. Thomas Thebaud</p>
+            <p>I built an identity verification system that weighs face and voice evidence by signal quality. A lip-sync check detected all 100 test clips in which the audio and video came from different segments of the same speaker.</p>
+          </li>
+          <li>
+            <h3>32-bit RISC-V Processor</h3>
+            <span class="period"><time datetime="2024-10">Oct 2024</time> – <time datetime="2024-12">Dec 2024</time></span>
+            <p class="topic">UC Santa Barbara · Advised by Prof. Bongjin Kim</p>
+            <p>I designed a five-stage pipelined processor in Verilog and a 1 GHz SRAM in Cadence Virtuoso. I simulated the integrated processor and memory to verify their timing and functionality.</p>
+          </li>
+          <li>
+            <h3>Neuromorphic Computing with Memristors</h3>
+            <span class="period"><time datetime="2022-06">Jun 2022</time> – <time datetime="2022-12">Dec 2022</time></span>
+            <p class="topic">Huazhong University of Science and Technology · Advised by Prof. Rui Yang</p>
+            <p>I fabricated tungsten oxide memristors and measured their switching behavior. I used those measurements to model the devices in simulations of spiking neural networks and reservoir computing.</p>
           </li>
           <li>
             <h3><a href="https://github.com/LMHDS/Reference-Review">Reference Review</a></h3>
             <p>A tool for checking paper references against source records, reviewing corrections, and exporting citations in APA and BibTeX.</p>
           </li>
         </ul>
+      </section>
+      <section id="internships" aria-labelledby="internships-heading">
+        <h2 id="internships-heading"><span aria-hidden="true">💼</span> Internships</h2>
       </section>
       <footer>
         <span>© Minghe Li</span>
